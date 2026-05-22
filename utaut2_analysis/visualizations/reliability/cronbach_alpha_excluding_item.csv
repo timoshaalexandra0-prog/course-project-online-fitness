@@ -1,0 +1,25 @@
+Код,Конструкт,Удалённый пункт,α полной шкалы,α без пункта,Δα
+PU,Воспринимаемая полезность, Using an online fitness service would help me achieve my health and fitness goals more effectively.,0.634,0.432,-0.202
+PU,Воспринимаемая полезность,Online training would allow me to exercise more regularly than I do now.,0.634,0.589,-0.044
+PU,Воспринимаемая полезность,Online fitness services provide sufficient quality to support meaningful progress.,0.634,0.585,-0.049
+PEOU,Лёгкость использования,I find it easy to use fitness apps or online training platforms.,0.414,0.361,-0.053
+PEOU,Лёгкость использования,The interface of most fitness apps / online platforms is clear and user-friendly.,0.414,0.307,-0.107
+PEOU,Лёгкость использования,I can easily find an online fitness service that suits my needs.,0.414,0.288,-0.126
+SI,Социальное влияние,"People who are important to me (friends, family, colleagues) would encourage me to use online fitness services.",0.651,0.541,-0.111
+SI,Социальное влияние,Many people in my social circle already use online formats for exercise or wellness.,0.651,0.598,-0.053
+SI,Социальное влияние,The growing popularity of online fitness in society motivates me to try it.,0.651,0.52,-0.131
+FC,Поддерживающие условия,"I have the necessary devices (smartphone, tablet, or laptop) to use online fitness services.",0.132,0.118,-0.014
+FC,Поддерживающие условия,I have enough space at home to follow online workout videos.,0.132,0.257,0.125
+FC,Поддерживающие условия,My internet connection is reliable enough to stream online workouts without interruption.,0.132,-0.12,-0.251
+HM,Гедоническая мотивация,I find the idea of working out through an app or online platform genuinely enjoyable.,0.515,0.461,-0.054
+HM,Гедоническая мотивация,Being able to exercise whenever and wherever I choose feels motivating and appealing to me.,0.515,0.26,-0.254
+HM,Гедоническая мотивация,"Features like progress tracking, streaks, and achievements in fitness apps make exercising more fun.",0.515,0.505,-0.009
+PV,Ценность цены,Online fitness services offer better value for money than a gym membership or personal trainer.,0.698,0.561,-0.137
+PV,Ценность цены,"I am willing to pay for an online fitness service if it delivers real, measurable value.",0.698,0.608,-0.09
+PV,Ценность цены,The pricing of online fitness services I am aware of seems reasonable for what they offer.,0.698,0.65,-0.048
+HAB,Привычка,Using digital tools or apps to support my exercise routine has become a natural part of my lifestyle.,0.895,0.86,-0.035
+HAB,Привычка,"When I think about exercising, turning to an app or online resource is my first instinct.",0.895,0.849,-0.046
+HAB,Привычка,"I regularly use online resources (videos, apps, platforms) as part of my fitness routine.",0.895,0.842,-0.053
+BI,Поведенческое намерение,I intend to use an online fitness service within the next three months.,0.664,0.522,-0.142
+BI,Поведенческое намерение,  I plan to make online fitness a regular part of my physical activity routine in the future.,0.664,0.568,-0.096
+BI,Поведенческое намерение," If a suitable online fitness service were available to me, I would use it.",0.664,0.617,-0.047
