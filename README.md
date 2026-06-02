@@ -47,13 +47,6 @@
 │   │    │   └── subscription.py                # Готовность к подписке
 │   │    └── provider_selection_criteria.py     # Критерии выбора поставщика
 │   └── visualizations/
-│       ├── demographics/
-│       ├── activity/
-│       ├── barriers/
-│       ├── attitude/
-│       ├── cities.png
-│       ├── fitness_goal.png
-│       └── provider_selection_criteria.png
 │
 ├── utaut2/                                    # Набор данных из собственного опроса
 │   ├── raw.xlsx                               # Исходный файл (186 записей)
@@ -89,20 +82,6 @@
 │   │    │   └── unstandardized_coefficients.py # OLS-регрессия, B нестандартизованные
 │   │    └── regression_diagnostics.py          # Диагностика остатков регрессии
 │   └── visualizations/
-│       ├── demographics/
-│       ├── activity/
-│       ├── constructs/
-│       ├── reliability/
-│       ├── group_comparisons/
-│       ├── regression/
-│       ├── exercise_barriers.png
-│       ├── fitness_goal.png
-│       ├── training_location.png
-│       ├── spearman_correlations.csv
-│       ├── spearman_correlations.png
-│       ├── shapiro_wilk_test.csv
-│       ├── regression_diagnostics.csv
-│       └── regression_diagnostics.png
 │
 └── datalens_scripts/                          # Скрипты Editor-чартов для Yandex DataLens
     ├── radar_construct_means.js               # Радарная диаграмма средних конструктов
