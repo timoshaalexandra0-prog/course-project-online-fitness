@@ -117,7 +117,7 @@
 
 Полная выборка — **186** респондентов. Аналитическая подвыборка (исключаем респондентов, не занимающихся и не собирающихся заниматься спортом) — **164** респондента.
 
-Ссылка: [kaggle](https://www.kaggle.com/datasets/sshtms/utaut2-online-fitness-india-2026).
+Ссылка: [Mendeley Data](https://data.mendeley.com/datasets/s3n589mpzc/1).
 
 ---
 
