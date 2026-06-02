@@ -222,7 +222,7 @@ OLS-регрессия `BI ~ PU + PEOU + SI + FC + HM + PV + HAB`, станда�
 
 ## Интерактивные чарты DataLens (`datalens_scripts/`)
 
-Скрипты для нестандартных визуализаций в [Yandex DataLens](https://datalens.yandex.cloud/) через Editor Charts. Написаны на JavaScript, используют `Editor.generateHtml()` для рендеринга SVG.
+Скрипты для нестандартных визуализаций в [Yandex DataLens](https://datalens.yandex.cloud/) через Editor Charts. Написаны на JavaScript, используют `Editor.generateHtml()` для рендеринга SVG. Результатом является данный [дашборд](https://datalens.ru/kyvd5n5h04304).
 
 - **`radar_construct_means.js`** — радарная диаграмма средних значений семи конструктов-предикторов
 - **`bubble_correlations_with_bi.js`** — пузырьковая диаграмма ранговых корреляций Спирмена с BI
